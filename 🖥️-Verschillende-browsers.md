@@ -10,7 +10,7 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
    - Safari: Safari ondersteund de H1 tag goed, alleen op oudere versies van Safari is het niet compleet zeker of de H1 tag ondersteund word.
    - Chrome: Chrome ondersteund de H1 tag ook goed, alleen is op de oudere versie van Chrome het niet zeker of de H1 tag ook even goed ondersteund 
      word
-   - IE: Internet Explorer ondersteund de H1 tag ook goed, alleen de oude versie van IE kan geen zekerheid geven of de H1 tag word ondersteund.
+   - IE: Internet Explorer ondersteund de H1 tag ook goed, alleen de oude versie van IE kan geen zekerheid geven of de H1 tag werd ondersteund.
 
 2. Formulier (form):
 
@@ -22,3 +22,31 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
    - IE: Internet Explorer word volgens de Can I Use site niet ondersteund, maar tijdens mijn test kon ik de form tag in HTML gewoon in IE gebruiken 
      zonder problemen.
 
+3. Input:
+
+   - Safari: Safari ondersteund het input element in HTML goed, alleen van versie 3.1 tot 5 is niet bekend of input in die versies ook goed werd
+     ondersteund.
+
+   - Chrome: Chrome ondersteund het input element bijna altijd, alleen in versie 4 tot 14 en 21 tot 25 is niet zeker of het input element goed werd 
+     ondersteund.
+
+   - IE: Internet Explorer ondersteund het input element ook goed, alleen de versie 6 tot 9 ondersteunen het input element niet.
+
+## 💅🏼 Geteste CSS technieken:
+
+1. Flexbox: 
+   
+   - Safari: Safari ondersteund de flexbox properties goed, alleen in versie 3.1 tot 6 moet gebruik gemaakt worden van de `-webkit-` prefix.
+
+   - Chrome: In Chrome worden de flexbox properties ook goed ondersteund, alleen in versie 4 tot 20 moet de `-webkit-` prefix worden gebruikt.
+
+   - IE: Internet Explorer ondersteund de flexbox propertys ook, maar alleen met het gebruik van de `-ms-` prefix. Versie 6 tot 9 word zelfs helemaal 
+     niet ondersteund.
+
+## 🖖 Geteste JavaScript technieken:
+
+1. Fetch:
+
+   - Safari: Safari ondersteund de fetch api in JavaScript goed, alleen de versie 3.1 tot 10 ondersteund fetch niet.
+
+   - Chrome: Chrome ondersteund de fetch api in JavaScript redelijk. In versie 4 tot 39 is de fetch api helemaal niet ondersteund en in versie 40 en 41 door gebruik te maken van `ServiceWorkers` en door Experimental Web Platform Features aan te zetten in `chrome://flags`. Dit is dus verre van ideaal
