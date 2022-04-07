@@ -110,3 +110,5 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
         // Do something with document.getElementById
         }
       ```
+
+3. addEventListener
