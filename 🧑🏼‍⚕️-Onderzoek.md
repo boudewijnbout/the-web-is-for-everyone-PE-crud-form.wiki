@@ -3,7 +3,7 @@
 ## ✍🏼 Introductie:
 In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende gebruikte technieken worden ondersteund in verschillende internet browsers. Dit is een belangrijke stap in het proces van progressive enhancement toepassen op een website en/of web app. Het is dan ook interessant om als voorbode te noemen dat er bijna altijd wel een kleine paar procent is op de wereld die een browser gebruikt die een aantal van de door mij gebruikte technieken niet ondersteund.
 
-## 📚 Gebruikte HTML technieken
+## 📚 Gebruikte HTML technieken:
 
 1. Heading 1 (h1):
    - C.I.U Score: `50.43%`.
@@ -19,19 +19,14 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
    - C.I.U Score: `96.36%`.
    - Uitleg: Word op zo goed als alle browsers ondersteund, alleen niet op oudere versies van IE (Internet Explorer), Opera en Firefox.
 
-## 💅🏼 Gebruikte CSS technieken
+## 💅🏼 Gebruikte CSS technieken:
 
 1. Flexbox: 
    - C.I.U Score: `96.5%`.
    - Uitleg: Word op meeste browsers ondersteund, maar hierbij is het soms wel nodig om in CSS een prefix te gebruiken. Zo moet je voor IE bijvoorbeeld 
      gebruik maken van de -ms- prefix, bij firefox gebruik maken van -moz- en bij safari en oudere versies van chrome gebruik maken van -webkit-.
 
-2. Grid:
-   - C.I.U Score: `93.53%`.
-   - Uitleg: Grid maakt net als flex-box gebruik van prefixes om beter ondersteund te worden op oudere browsers. Het is alleen wel merkbaar dat flex-box 
-     al langer bestaat, omdat grid op *echt* oudere browsers helemaal niet word ondersteund, terwijl flex hierbij nog gebruik kan maken van prefixes.
-
-## 🖖 Gebruikte JavaScript technieken
+## 🖖 Gebruikte JavaScript technieken:
 
 1. Fetch: 
    - C.I.U Score: `93.65%`.
