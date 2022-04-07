@@ -49,4 +49,30 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
 
    - Safari: Safari ondersteund de fetch api in JavaScript goed, alleen de versie 3.1 tot 10 ondersteund fetch niet.
 
-   - Chrome: Chrome ondersteund de fetch api in JavaScript redelijk. In versie 4 tot 39 is de fetch api helemaal niet ondersteund en in versie 40 en 41 door gebruik te maken van `ServiceWorkers` en door Experimental Web Platform Features aan te zetten in `chrome://flags`. Dit is dus verre van ideaal
+   - Chrome: Chrome ondersteund de fetch api in JavaScript redelijk. In versie 4 tot 39 is de fetch api helemaal niet ondersteund en in versie 40 en 41 
+     door gebruik te maken van `ServiceWorkers` en door Experimental Web Platform Features aan te zetten in `chrome://flags`. Dit is dus verre van 
+     ideaal.
+
+   - IE: Internet Explorer ondersteund voor zover bekend de fetch API niet. Dit is jammer, maar er is een manier om hier omheen te programmeren, deze 
+     manier lees je hieronder.
+
+   Oplossing:
+
+    - De makkelijkste manier om het probleem met de fetch API op te lossen, is door gebruik te maken van feature detection in JavaScript. De oplossing 
+      werkt als volgt: Er word via JavaScript standaard gebruik gemaakt van een endpoint die wijst naar een node back-end, dit zodat het formulier altijd 
+      kan worden verstuurd en de data aan de api kan worden toegevoegd. Dit is perfect, omdat hiervoor geen fetch gebruikt hoeft te worden in de browser 
+      van de gebruiker. Daarnaast is er een client-side JavaScript bestand wat nagaat of de fetch api in de browser word ondersteund, dit gebeurd door de 
+      volgende code te gebruiken: 
+    
+      <br>
+
+      ```js
+        if (window.fetch) {
+        // run my fetch request here
+        } else {
+        // do something with XMLHttpRequest?
+        }
+      ```
+
+2. querySelector
+
