@@ -20,4 +20,5 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
    - Chrome: Chrome ondersteund de form tag goed, alleen Chrome browsers van versie 4 tot 9 ondersteunen de form tag niet.
 
    - IE: Internet Explorer word volgens de Can I Use site niet ondersteund, maar tijdens mijn test kon ik de form tag in HTML gewoon in IE gebruiken 
-     zonder problemen
+     zonder problemen.
+
