@@ -3,7 +3,7 @@
 ## ✍🏼 Introductie:
 In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende gebruikte technieken worden ondersteund in verschillende internet browsers. Dit is een belangrijke stap in het proces van progressive enhancement toepassen op een website en/of web app. Het is dan ook interessant om als voorbode te noemen dat er bijna altijd wel een kleine paar procent is op de wereld die een browser gebruikt die een aantal van de door mij gebruikte technieken niet ondersteund.
 
-## 📚 Gebruikte technieken
+## 📚 Gebruikte HTML technieken
 
 1. Heading 1 (h1):
    - C.I.U Score: 50.43%.
@@ -18,6 +18,8 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
 3. Input: 
    - C.I.U Score: 96.36%.
    - Uitleg: Word op zo goed als alle browsers ondersteund, alleen niet op oudere versies van IE (Internet Explorer), Opera en Firefox.
+
+## 📚 Gebruikte CSS technieken
 
 
 
