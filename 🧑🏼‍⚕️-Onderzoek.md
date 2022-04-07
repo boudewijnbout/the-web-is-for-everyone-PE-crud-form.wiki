@@ -6,20 +6,25 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
 ## 📚 Gebruikte HTML technieken
 
 1. Heading 1 (h1):
-   - C.I.U Score: 50.43%.
+   - C.I.U Score: `50.43%`.
    - Uitleg: Deze score lijkt laag, maar er is voor het H1 element geen fallback. Het h1 element zal alsnog blijven werken op de pagina, 
      alleen zal de semantische waarde hoogstwaarschijnlijk omlaag gaan.
 
 2. Formulier (form):
-   - C.I.U Score: 95.81%.
+   - C.I.U Score: `95.81%`.
    - Uitleg: Word op bijna alle huidige (moderne) browsers ondersteund. Interessant om te noemen is wel dat IE (Internet Explorer) helemaal geen gebruik 
      kan maken van het form element.
 
 3. Input: 
-   - C.I.U Score: 96.36%.
+   - C.I.U Score: `96.36%`.
    - Uitleg: Word op zo goed als alle browsers ondersteund, alleen niet op oudere versies van IE (Internet Explorer), Opera en Firefox.
 
-## 📚 Gebruikte CSS technieken
+## 💅🏼 Gebruikte CSS technieken
+
+1. Flexbox: 
+   - C.I.U Score: `96.5%`.
+   - Uitleg: Word op meeste browsers ondersteund, maar hierbij is het soms wel nodig om in CSS een prefix te gebruiken. Zo moet je voor IE bijvoorbeeld 
+     gebruik maken van de -ms- prefix, bij firefox gebruik maken van -moz- en bij safari en oudere versies van chrome gebruik maken van -webkit-.
 
 
 
