@@ -6,7 +6,7 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
 ## 📚 Geteste HTML technieken:
 
 1. Heading 1 (h1):
-   <br>
+   <br><br>
    <details>
      <summary>Safari</summary>
    </details>
