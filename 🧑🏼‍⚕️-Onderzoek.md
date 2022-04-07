@@ -31,5 +31,19 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
    - Uitleg: Grid maakt net als flex-box gebruik van prefixes om beter ondersteund te worden op oudere browsers. Het is alleen wel merkbaar dat flex-box 
      al langer bestaat, omdat grid op *echt* oudere browsers helemaal niet word ondersteund, terwijl flex hierbij nog gebruik kan maken van prefixes.
 
+## 🖖 Gebruikte JavaScript technieken
 
+1. Fetch: 
+   - C.I.U Score: `93.65%`.
+   - Uitleg: Word op sommige oudere browsers ondersteund d.m.v het gebruik van een prefix, maar fetch is op sommige browsers, zoals IE en Opera Mini 
+     helemaal niet te gebruiken, ongeacht de versie.
+
+2. querySelector:
+   - C.I.U Score: `96.58%`.
+   - Uitleg: Word over het overgrote gedeelte van de browsers ondersteund, alleen oudere versies van firefox en IE werken helemaal niet, of hebben een 
+     prefix nodig.
+
+3. addEventListener: 
+   - C.I.U Score: `96.56%`.
+   - Uitleg: Word op bijna alle browsers ondersteund zonder prefix. Alleen een oudere versie van IE ondersteund de addEventListener functie niet.
 
