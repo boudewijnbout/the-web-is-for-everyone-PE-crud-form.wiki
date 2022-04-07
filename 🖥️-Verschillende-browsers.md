@@ -76,3 +76,37 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
 
 2. querySelector
 
+   - Safari: De querySelector methode in JavaScript word sinds 2021 door Safari ondersteund, dit is uiteraard nog niet lang en een hoop gebruikers zullen 
+     nog op oude versies van Safari zitten. Hier heb ik al een oplossing voor bedacht, deze staat onderaan uitgelegd.
+
+   - Chrome: Chrome heeft eigenlijk hetzelfde 'probleem' als Safari. De querySelector word wel ondersteund, maar nog niet lang genoeg, ook hierbij zullen 
+     een hoop gebruikers nog op de oudere versies van Chrome browsen.
+
+   - IE: Internet Explorer daarentegen ondersteund de querySelector al volledig sinds versie 9 - 10 in 2012. Alleen versie 6, 7 en 8 werken niet tot 
+     matig.
+
+    Oplossing:
+    
+    - De makkelijkste manier om het probleem met de querySelector op te lossen is door gebruik te maken van wederom een feature detection, ditmaal op de 
+      querySelector zelf. Als de querySelector niet ondersteund word in de browser kan er gebruik worden gemaakt van, bijvoorbeeld door onderstaande code 
+      te gebruiken deze methode is al veel langer ondersteund.
+ 
+      <br>
+
+      ```js
+       document.getElementById(id)
+      ```
+
+      <br>  
+
+    - Om te kijken of de browser de querySelector ondersteund kan onderstaande code worden gebruikt:
+
+      <br>
+
+      ```js
+       if (window.querySelector) {
+        // If the querySelector exists
+        } else {
+        // Do something with document.getElementById
+        }
+      ```
