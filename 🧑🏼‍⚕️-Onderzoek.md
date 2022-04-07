@@ -26,5 +26,10 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
    - Uitleg: Word op meeste browsers ondersteund, maar hierbij is het soms wel nodig om in CSS een prefix te gebruiken. Zo moet je voor IE bijvoorbeeld 
      gebruik maken van de -ms- prefix, bij firefox gebruik maken van -moz- en bij safari en oudere versies van chrome gebruik maken van -webkit-.
 
+2. Grid:
+   - C.I.U Score: `93.53%`.
+   - Uitleg: Grid maakt net als flex-box gebruik van prefixes om beter ondersteund te worden op oudere browsers. Het is alleen wel merkbaar dat flex-box 
+     al langer bestaat, omdat grid op *echt* oudere browsers helemaal niet word ondersteund, terwijl flex hierbij nog gebruik kan maken van prefixes.
+
 
 
