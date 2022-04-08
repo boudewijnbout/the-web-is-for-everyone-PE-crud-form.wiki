@@ -74,7 +74,7 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
         }
       ```
 
-2. querySelector
+2. querySelector:
 
    - Safari: De querySelector methode in JavaScript word sinds 2021 door Safari ondersteund, dit is uiteraard nog niet lang en een hoop gebruikers zullen 
      nog op oude versies van Safari zitten. Hier heb ik al een oplossing voor bedacht, deze staat onderaan uitgelegd.
@@ -111,4 +111,13 @@ In onderstaand onderzoek heb ik onderzocht en gedocumenteerde hoe de verschillen
         }
       ```
 
-3. addEventListener
+3. addEventListener:
+
+     - Safari: Safari ondersteund de addEventListener methode van JavaScript 
+       goed en ook al sinds 2008. 
+
+     - Chrome: Chrome ondersteund de addEventListener methode van JavaScript 
+       ook goed. Chrome ondersteund deze methode al sinds 2010.
+
+     - IE: Internet Explorer ondersteund de addEventListener methode van JavaScript best goed, alleen versie 6 tot 8 word niet ondersteund. IE 
+       ondersteund de addEventLister methode sinds 2012.
