@@ -48,7 +48,7 @@ Ik heb voor niet ondersteunde browsers gebruik gemaakt van de `cut the mustard` 
 <script type="module" src="scripts/index.js"></script>
 ```
 
-Dit JavaScript bestand bestaat uit een fetch naar de api van Chippr. Het mooie hiervan is dat dit JavaScript bestand alleen word ingeladen als JavaScript word ondersteund, als modules in de browser word ondersteund geld dit ook voor de volgende dingen: `const`, `let`, `async`, `fetch`, `arrow functies`, `rest parameters`, `classes`, `template literals`, `generators` en `JavaScript Modules`,
+Dit JavaScript bestand bestaat uit een fetch naar de api van Chippr. Het mooie hiervan is dat dit JavaScript bestand alleen word ingeladen als JavaScript word ondersteund, als modules in de browser word ondersteund geld dit ook voor de volgende dingen: `const`, `let`, `async`, `fetch`, `arrow functies`, `rest parameters`, `classes`, `template literals`, `generators` en `JavaScript Modules`.
 
  
 
