@@ -40,3 +40,15 @@ In onderstaand onderzoek is onderzocht en gedocumenteerd hoe de verschillende ge
    - C.I.U Score: `96.56%`.
    - Uitleg: Word op bijna alle browsers ondersteund zonder prefix. Alleen een oudere versie van IE ondersteund de addEventListener functie niet.
 
+### P.E JavaScript
+
+Ik heb voor niet ondersteunde browsers gebruik gemaakt van de `cut the mustard` methode. Ik heb dit gedaan door het JavaScript bestand ingeladen op de volgende manier:
+
+```js
+<script type="module" src="scripts/index.js"></script>
+```
+
+Dit JavaScript bestand bestaat uit een fetch naar de api van Chippr. Het mooie hiervan is dat dit JavaScript bestand alleen word ingeladen als JavaScript word ondersteund, als modules in de browser word ondersteund geld dit ook voor de volgende dingen: `const`, `let`, `async`, `fetch`, `arrow functies`, `rest parameters`, `classes`, `template literals`, `generators` en `JavaScript Modules`,
+
+ 
+
