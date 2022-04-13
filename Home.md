@@ -10,6 +10,5 @@
 
 🗺 Vind je weg door onze applicatie
 
-* [🖥 Code](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev)
-* [⚠️ Issues](https://github.com/boudewijnbout/keep-users-in-control-chippr.dev/issues)
-* [🌐 Live site](https://boudewijnbout.github.io/keep-users-in-control-chippr.dev/)
+* [🖥 Code](https://github.com/boudewijnbout/the-web-is-for-everyone-PE-crud-form)
+* [⚠️ Issues](https://github.com/boudewijnbout/the-web-is-for-everyone-PE-crud-form/issues)
